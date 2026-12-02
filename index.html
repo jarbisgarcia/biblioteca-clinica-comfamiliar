@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <title>Biblioteca Clínica Comfamiliar</title>
+  <link rel="stylesheet" href="assets/estilos.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-mark">✚</div>
+    <div>
+      <p class="eyebrow">COMFAMILIAR · PEREIRA</p>
+      <h1>Biblioteca Clínica</h1>
+      <p class="tagline">La evidencia al servicio de una mejor atención</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">RESPUESTA RÁPIDA · ATENCIÓN SEGURA</p>
+      <h2>Códigos de respuesta institucional</h2>
+      <p class="intro">Selecciona el código que deseas consultar.</p>
+    </section>
+
+    <section class="carousel-section" aria-label="Carrusel de códigos institucionales">
+      <button class="carousel-arrow prev" id="prev" aria-label="Código anterior">‹</button>
+      <div class="carousel-viewport">
+        <div class="carousel-track" id="carouselTrack">
+          <button class="code-card active" data-code="azul" style="--accent:#25cfff">
+            <img src="assets/img/codigo-azul.jpg" alt="Ilustración anatómica de corazón con monitor electrocardiográfico">
+            <span class="card-title">Código Azul</span>
+          </button>
+          <button class="code-card" data-code="obstetrico" style="--accent:#f472b6">
+            <img src="assets/img/codigo-obstetrico.jpg" alt="Ilustración médica de embarazo y feto">
+            <span class="card-title">Código Obstétrico</span>
+          </button>
+          <button class="code-card" data-code="ictus" style="--accent:#a78bfa">
+            <img src="assets/img/codigo-ictus.jpg" alt="Ilustración anatómica de cerebro humano">
+            <span class="card-title">Código Ictus</span>
+          </button>
+          <button class="code-card" data-code="infarto" style="--accent:#ff6975">
+            <img src="assets/img/codigo-infarto.jpg" alt="Ilustración anatómica de corazón y circulación coronaria">
+            <span class="card-title">Código Infarto</span>
+          </button>
+          <button class="code-card" data-code="sepsis" style="--accent:#fbbf24">
+            <img src="assets/img/codigo-sepsis.jpg" alt="Ilustración microscópica de microorganismos y células sanguíneas">
+            <span class="card-title">Código Sepsis</span>
+          </button>
+        </div>
+      </div>
+      <button class="carousel-arrow next" id="next" aria-label="Código siguiente">›</button>
+    </section>
+    <div class="carousel-dots" id="carouselDots" aria-label="Seleccionar código">
+      <button class="dot active" aria-label="Código Azul"></button>
+      <button class="dot" aria-label="Código Obstétrico"></button>
+      <button class="dot" aria-label="Código Ictus"></button>
+      <button class="dot" aria-label="Código Infarto"></button>
+      <button class="dot" aria-label="Código Sepsis"></button>
+    </div>
+
+    <section class="detail-panel" id="detailPanel" aria-live="polite">
+      <div class="detail-heading">
+        <div>
+          <p class="eyebrow">FICHA DEL CÓDIGO</p>
+          <h2 id="detailTitle">Código Azul</h2>
+          <p id="detailDescription">Respuesta institucional ante paro cardiorrespiratorio.</p>
+        </div>
+        <span class="status-pill">Consulta institucional</span>
+      </div>
+      <div class="resource-grid" id="resourceGrid">
+        <article class="resource">
+          <span class="resource-icon">PDF</span>
+          <div><h3>Protocolo institucional vigente</h3><p>Documento oficial aprobado que establece cómo debe actuar la institución ante esta emergencia.</p></div>
+          <a class="resource-link" id="protocolLink" href="https://drive.google.com/file/d/1UTXONN-myc24OR5u9230pwPeS56DXSr_/view?usp=drive_link" target="_blank" rel="noopener">Consultar PDF ↗</a>
+        </article>
+        <article class="resource"><span class="resource-icon">01</span><div><h3>Algoritmo de actuación</h3><p>Diagrama paso a paso de las acciones de los integrantes del equipo asistencial.</p></div><span class="pending">Enlace pendiente</span></article>
+        <article class="resource"><span class="resource-icon">02</span><div><h3>Criterios de activación</h3><p>Condiciones clínicas y operativas que determinan cuándo y cómo activar el código.</p></div><span class="pending">Contenido pendiente</span></article>
+        <article class="resource"><span class="resource-icon">03</span><div><h3>Tiempos críticos</h3><p>Tiempos de respuesta y actuaciones prioritarias establecidos en el protocolo institucional.</p></div><span class="pending">Contenido pendiente</span></article>
+        <article class="resource"><span class="resource-icon">04</span><div><h3>Responsables y funciones</h3><p>Roles, responsabilidades y actividades de cada integrante del equipo de respuesta.</p></div><span class="pending">Contenido pendiente</span></article>
+        <article class="resource"><span class="resource-icon">05</span><div><h3>Documentos y herramientas relacionadas</h3><p>Formatos, listas de chequeo, registros y demás recursos de apoyo.</p></div><span class="pending">Contenido pendiente</span></article>
+      </div>
+    </section>
+
+    <section class="other-sections">
+      <h2>Explora la biblioteca</h2>
+      <div class="section-chips">
+        <span>Guías de práctica clínica</span><span>Protocolos institucionales</span>
+        <span>Rutas de atención</span><span>Algoritmos clínicos</span>
+        <span>Herramientas clínicas</span><span>Actualizaciones y novedades</span>
+      </div>
+    </section>
+  </main>
+  <footer>Biblioteca Clínica Comfamiliar · Prototipo visual y funcional</footer>
+  <script src="assets/funciones.js"></script>
+</body>
+</html>
