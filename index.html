@@ -3,96 +3,114 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080d18">
-  <title>Biblioteca Clínica Comfamiliar</title>
-  <link rel="stylesheet" href="assets/estilos.css">
+  <meta name="theme-color" content="#123b5d">
+  <meta name="description" content="Biblioteca Clínica Comfamiliar: conocimiento, evidencia y herramientas para apoyar una atención segura y de calidad.">
+  <title>Biblioteca Clínica Comfamiliar | Centro de conocimiento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
   <header class="site-header">
-    <div class="brand-mark">✚</div>
-    <div>
-      <p class="eyebrow">COMFAMILIAR · PEREIRA</p>
-      <h1>Biblioteca Clínica</h1>
-      <p class="tagline">La evidencia al servicio de una mejor atención</p>
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Biblioteca Clínica Comfamiliar, inicio">
+        <span class="brand-mark" aria-hidden="true">+</span>
+        <span class="brand-copy"><strong>COMFAMILIAR</strong><small>BIBLIOTECA CLÍNICA</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <a href="#explorar">Explorar</a><a href="#aprendizaje">Aula clínica</a><a href="#actualizaciones">Actualizaciones</a><a href="#acerca">Acerca de</a>
+      </nav>
+      <a class="header-cta" href="#explorar">Consultar biblioteca <span>↗</span></a>
     </div>
   </header>
 
-  <main>
+  <main id="contenido">
     <section class="hero">
-      <p class="eyebrow">RESPUESTA RÁPIDA · ATENCIÓN SEGURA</p>
-      <h2>Códigos de respuesta institucional</h2>
-      <p class="intro">Selecciona el código que deseas consultar.</p>
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> CONOCIMIENTO PARA LA PRÁCTICA CLÍNICA</div>
+        <h1>La evidencia que<br><em>acompaña cada decisión.</em></h1>
+        <p class="hero-lead">Un espacio de consulta y aprendizaje para fortalecer la calidad, la seguridad y la excelencia en la atención.</p>
+        <form class="search-box" id="searchForm" role="search">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <label class="sr-only" for="globalSearch">Buscar en la biblioteca</label>
+          <input id="globalSearch" type="search" placeholder="Busca una guía, protocolo, tema o herramienta..." autocomplete="off">
+          <button type="submit">Buscar <span>→</span></button>
+        </form>
+        <div class="hero-meta"><span>⌕ Búsqueda por palabras clave</span><span>◈ Recursos organizados por temática</span><span>▣ Consulta desde cualquier dispositivo</span></div>
+      </div>
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
     </section>
 
-    <section class="carousel-section" aria-label="Carrusel de códigos institucionales">
-      <button class="carousel-arrow prev" id="prev" aria-label="Código anterior">‹</button>
-      <div class="carousel-viewport">
-        <div class="carousel-track" id="carouselTrack">
-          <button class="code-card active" data-code="azul" style="--accent:#25cfff">
-            <img src="assets/img/codigo-azul.jpg" alt="Ilustración anatómica de corazón con monitor electrocardiográfico">
-            <span class="card-title">Código Azul</span>
-          </button>
-          <button class="code-card" data-code="obstetrico" style="--accent:#f472b6">
-            <img src="assets/img/codigo-obstetrico.jpg" alt="Ilustración médica de embarazo y feto">
-            <span class="card-title">Código Obstétrico</span>
-          </button>
-          <button class="code-card" data-code="ictus" style="--accent:#a78bfa">
-            <img src="assets/img/codigo-ictus.jpg" alt="Ilustración anatómica de cerebro humano">
-            <span class="card-title">Código Ictus</span>
-          </button>
-          <button class="code-card" data-code="infarto" style="--accent:#ff6975">
-            <img src="assets/img/codigo-infarto.jpg" alt="Ilustración anatómica de corazón y circulación coronaria">
-            <span class="card-title">Código Infarto</span>
-          </button>
-          <button class="code-card" data-code="sepsis" style="--accent:#fbbf24">
-            <img src="assets/img/codigo-sepsis.jpg" alt="Ilustración microscópica de microorganismos y células sanguíneas">
-            <span class="card-title">Código Sepsis</span>
-          </button>
+    <section class="container quick-strip" aria-label="Accesos rápidos">
+      <a href="#explorar" data-filter-shortcut="Respuesta clínica"><span class="quick-icon coral">✚</span><span><b>Respuesta clínica</b><small>Códigos y emergencias</small></span><span class="quick-arrow">↗</span></a>
+      <a href="#explorar" data-filter-shortcut="Guías de práctica clínica"><span class="quick-icon blue">▤</span><span><b>Guías clínicas</b><small>Recomendaciones basadas en evidencia</small></span><span class="quick-arrow">↗</span></a>
+      <a href="#explorar" data-filter-shortcut="Protocolos institucionales"><span class="quick-icon teal">☷</span><span><b>Protocolos</b><small>Procesos y procedimientos</small></span><span class="quick-arrow">↗</span></a>
+      <a href="#aprendizaje"><span class="quick-icon gold">✳</span><span><b>Aula clínica</b><small>Aprendizaje aplicado</small></span><span class="quick-arrow">↗</span></a>
+    </section>
+
+    <section class="section container" id="explorar">
+      <div class="section-heading">
+        <div><div class="eyebrow dark">BIBLIOTECA DE RECURSOS</div><h2>Explora el conocimiento</h2><p>Encuentra recursos clínicos por categoría o utiliza los filtros para llegar más rápido.</p></div>
+        <span class="resource-count" id="resourceCount">8 áreas temáticas</span>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filtrar recursos">
+        <button class="filter-chip active" data-filter="Todos">Todos</button>
+        <button class="filter-chip" data-filter="Respuesta clínica">Respuesta clínica</button>
+        <button class="filter-chip" data-filter="Guías de práctica clínica">Guías clínicas</button>
+        <button class="filter-chip" data-filter="Protocolos institucionales">Protocolos</button>
+        <button class="filter-chip" data-filter="Rutas de atención">Rutas</button>
+        <button class="filter-chip" data-filter="Algoritmos clínicos">Algoritmos</button>
+        <button class="filter-chip" data-filter="Herramientas clínicas">Herramientas</button>
+        <button class="filter-chip" data-filter="Educación clínica">Educación</button>
+        <button class="filter-chip" data-filter="Actualizaciones">Actualizaciones</button>
+      </div>
+      <div class="resource-grid" id="resourceGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>No encontramos resultados</h3><p>Prueba con otra palabra o cambia los filtros.</p><button class="text-button" id="clearSearch">Limpiar búsqueda</button></div>
+    </section>
+
+    <section class="learning-section" id="aprendizaje">
+      <div class="container learning-layout">
+        <div class="learning-copy">
+          <div class="eyebrow light">APRENDIZAJE CONTINUO</div>
+          <h2>Del conocimiento<br> a la práctica.</h2>
+          <p>Fortalece competencias mediante experiencias breves, casos para analizar y recursos que conectan la evidencia con los escenarios reales de atención.</p>
+          <a class="button button-light" href="#caso-demo">Explorar aula clínica <span>→</span></a>
+        </div>
+        <div class="learning-card" id="caso-demo">
+          <div class="learning-card-top"><span class="pill pill-demo">ACTIVIDAD DEMOSTRATIVA</span><span class="step-label">CASO 01 · 2 MIN</span></div>
+          <div class="case-icon">◎</div>
+          <h3>Razonamiento clínico</h3>
+          <p>En un escenario simulado, ¿cuál debería ser el primer paso antes de aplicar un algoritmo institucional?</p>
+          <div class="quiz-options" id="quizOptions">
+            <button data-correct="false">Aplicarlo sin revisar su alcance.</button>
+            <button data-correct="true">Verificar población, contexto y versión vigente.</button>
+            <button data-correct="false">Asumir que aplica a todos los pacientes.</button>
+          </div>
+          <p class="quiz-feedback" id="quizFeedback" aria-live="polite">Selecciona una respuesta para recibir retroalimentación.</p>
+          <small class="demo-note">Ejercicio educativo ilustrativo; no constituye orientación para la atención de pacientes.</small>
         </div>
       </div>
-      <button class="carousel-arrow next" id="next" aria-label="Código siguiente">›</button>
     </section>
-    <div class="carousel-dots" id="carouselDots" aria-label="Seleccionar código">
-      <button class="dot active" aria-label="Código Azul"></button>
-      <button class="dot" aria-label="Código Obstétrico"></button>
-      <button class="dot" aria-label="Código Ictus"></button>
-      <button class="dot" aria-label="Código Infarto"></button>
-      <button class="dot" aria-label="Código Sepsis"></button>
-    </div>
 
-    <section class="detail-panel" id="detailPanel" aria-live="polite">
-      <div class="detail-heading">
-        <div>
-          <p class="eyebrow">FICHA DEL CÓDIGO</p>
-          <h2 id="detailTitle">Código Azul</h2>
-          <p id="detailDescription">Respuesta institucional ante paro cardiorrespiratorio.</p>
-        </div>
-        <span class="status-pill">Consulta institucional</span>
+    <section class="section container updates-section" id="actualizaciones">
+      <div class="section-heading">
+        <div><div class="eyebrow dark">CONFIANZA Y TRAZABILIDAD</div><h2>Información con contexto</h2><p>La consulta clínica requiere saber de dónde proviene un recurso y cuál es su estado documental.</p></div>
       </div>
-      <div class="resource-grid" id="resourceGrid">
-        <article class="resource">
-          <span class="resource-icon">PDF</span>
-          <div><h3>Protocolo institucional vigente</h3><p>Documento oficial aprobado que establece cómo debe actuar la institución ante esta emergencia.</p></div>
-          <a class="resource-link" id="protocolLink" href="https://drive.google.com/file/d/1UTXONN-myc24OR5u9230pwPeS56DXSr_/view?usp=drive_link" target="_blank" rel="noopener">Consultar PDF ↗</a>
-        </article>
-        <article class="resource"><span class="resource-icon">01</span><div><h3>Algoritmo de actuación</h3><p>Diagrama paso a paso de las acciones de los integrantes del equipo asistencial.</p></div><span class="pending">Enlace pendiente</span></article>
-        <article class="resource"><span class="resource-icon">02</span><div><h3>Criterios de activación</h3><p>Condiciones clínicas y operativas que determinan cuándo y cómo activar el código.</p></div><span class="pending">Contenido pendiente</span></article>
-        <article class="resource"><span class="resource-icon">03</span><div><h3>Tiempos críticos</h3><p>Tiempos de respuesta y actuaciones prioritarias establecidos en el protocolo institucional.</p></div><span class="pending">Contenido pendiente</span></article>
-        <article class="resource"><span class="resource-icon">04</span><div><h3>Responsables y funciones</h3><p>Roles, responsabilidades y actividades de cada integrante del equipo de respuesta.</p></div><span class="pending">Contenido pendiente</span></article>
-        <article class="resource"><span class="resource-icon">05</span><div><h3>Documentos y herramientas relacionadas</h3><p>Formatos, listas de chequeo, registros y demás recursos de apoyo.</p></div><span class="pending">Contenido pendiente</span></article>
+      <div class="trust-grid">
+        <article><span class="trust-icon">01</span><h3>Fuente identificable</h3><p>Cada recurso deberá mostrar su origen, entidad emisora y referencia documental.</p></article>
+        <article><span class="trust-icon">02</span><h3>Control de versiones</h3><p>La ficha documental permitirá identificar versión, aprobación y fecha de revisión.</p></article>
+        <article><span class="trust-icon">03</span><h3>Revisión responsable</h3><p>La vigencia debe ser confirmada por el responsable institucional antes de publicar.</p></article>
       </div>
     </section>
 
-    <section class="other-sections">
-      <h2>Explora la biblioteca</h2>
-      <div class="section-chips">
-        <span>Guías de práctica clínica</span><span>Protocolos institucionales</span>
-        <span>Rutas de atención</span><span>Algoritmos clínicos</span>
-        <span>Herramientas clínicas</span><span>Actualizaciones y novedades</span>
-      </div>
-    </section>
+    <section class="about-band" id="acerca"><div class="container about-inner"><div><div class="eyebrow light">BIBLIOTECA CLÍNICA COMFAMILIAR</div><h2>Conocimiento compartido.<br><em>Atención fortalecida.</em></h2></div><p>Un entorno digital para consultar, aprender y acceder a recursos que apoyan la práctica clínica, con criterios de calidad, actualización y seguridad.</p></div></section>
   </main>
-  <footer>Biblioteca Clínica Comfamiliar · Prototipo visual y funcional</footer>
-  <script src="assets/funciones.js"></script>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand brand-footer" href="#"><span class="brand-mark">+</span><span class="brand-copy"><strong>COMFAMILIAR</strong><small>BIBLIOTECA CLÍNICA</small></span></a><p>Plataforma de consulta y aprendizaje clínico.</p><span>© <span id="year"></span> · Versión 2.0 en desarrollo</span></div></footer>
+  <script src="app.js"></script>
 </body>
 </html>

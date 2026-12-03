@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "description": "Catálogo inicial. Completar únicamente con documentos institucionales autorizados y verificados.",
+  "resources": [],
+  "required_fields": [
+    "id",
+    "titulo",
+    "categoria",
+    "descripcion",
+    "url",
+    "entidad_emisora",
+    "version",
+    "fecha_aprobacion",
+    "fecha_revision",
+    "estado",
+    "responsable_revision"
+  ],
+  "status_values": [
+    "Vigente",
+    "En revisión",
+    "Obsoleto",
+    "Pendiente de validación"
+  ],
+  "publication_rule": "No publicar documentos clínicos hasta validar autorización de divulgación, versión, vigencia, fuente y responsable institucional."
+}
