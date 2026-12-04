@@ -1,0 +1,17 @@
+{
+  "name": "Centro de Conocimiento Clínico Comfamiliar",
+  "short_name": "Centro de Conocimiento",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#123b5d",
+  "icons": [
+    {
+      "src": "logo-comfamiliar.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
